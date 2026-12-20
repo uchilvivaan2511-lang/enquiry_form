@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admission enquiry | Lakeview Tutorials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+  <aside class="brand">
+    <p class="logo">Lakeview Tutorials</p>
+    <p class="pitch">Tell us about your child once. We will call you back with batch timings and fees.</p>
+    <ul class="promise">
+      <li>Takes about two minutes</li>
+      <li>A free demo class</li>
+      <li>No payment needed</li>
+    </ul>
+    <div class="scene" aria-hidden="true">
+      <span class="sun"></span><span class="hill far"></span><span class="hill near"></span><span class="water"></span>
+    </div>
+  </aside>
+
+  <main class="card">
+    <h1>Admission enquiry</h1>
+    <p class="lede">Three short steps. We will call you back within two working days.</p>
+
+    <div id="progress" class="progress">
+      <div class="dots" aria-hidden="true"><span>Student</span><span>Course</span><span>Contact</span></div>
+      <p id="counter">Step 1 of 3</p>
+    </div>
+
+    <form id="enquiry" novalidate>
+
+      <!-- STEP 1 -->
+      <div class="step">
+        <h2 tabindex="-1">About the student</h2>
+
+        <div class="field">
+          <label for="student-name">Student's name</label>
+          <input type="text" id="student-name" autocomplete="off">
+          <span class="error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="class">Class going into</label>
+          <select id="class">
+            <option value="">Choose a class</option>
+            <option>Class 8</option>
+            <option>Class 9</option>
+            <option>Class 10</option>
+            <option>Class 11</option>
+            <option>Class 12</option>
+          </select>
+          <span class="error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="school">School</label>
+          <input type="text" id="school" autocomplete="off">
+          <span class="error" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step">
+        <h2 tabindex="-1">What you are looking for</h2>
+
+        <fieldset class="field" id="subjects">
+          <legend>Subjects</legend>
+          <div class="option"><input type="checkbox" id="sub-maths" name="subjects" value="Maths"><label for="sub-maths">Maths</label></div>
+          <div class="option"><input type="checkbox" id="sub-science" name="subjects" value="Science"><label for="sub-science">Science</label></div>
+          <div class="option"><input type="checkbox" id="sub-english" name="subjects" value="English"><label for="sub-english">English</label></div>
+          <span class="error" aria-live="polite"></span>
+        </fieldset>
+
+        <fieldset class="field" id="batch">
+          <legend>Batch timing</legend>
+          <div class="option"><input type="radio" id="batch-morning" name="batch" value="Morning"><label for="batch-morning">Morning</label></div>
+          <div class="option"><input type="radio" id="batch-evening" name="batch" value="Evening"><label for="batch-evening">Evening</label></div>
+          <span class="error" aria-live="polite"></span>
+        </fieldset>
+
+        <div class="field">
+          <label for="heard">How did you hear about us?</label>
+          <select id="heard">
+            <option value="">Choose one</option>
+            <option>A friend or relative</option>
+            <option>Poster or flyer</option>
+            <option>Social media</option>
+            <option>Search online</option>
+            <option>Other</option>
+          </select>
+          <span class="error" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step">
+        <h2 tabindex="-1">Who should we call back?</h2>
+
+        <div class="field">
+          <label for="parent-name">Parent's name</label>
+          <input type="text" id="parent-name" autocomplete="off">
+          <span class="error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="mobile">Mobile number</label>
+          <input type="tel" id="mobile" autocomplete="off">
+          <span class="error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" autocomplete="off">
+          <span class="error" aria-live="polite"></span>
+        </div>
+
+        <h3>Check your answers</h3>
+        <dl id="review" class="review"></dl>
+      </div>
+
+      <div class="nav">
+        <button type="button" id="back" class="btn quiet">Back</button>
+        <button type="button" id="next" class="btn loud">Next</button>
+        <button type="submit" id="submit" class="btn loud">Submit enquiry</button>
+      </div>
+
+    </form>
+
+    <section id="done" class="done" tabindex="-1" hidden>
+      <h2>Thank you, we have your enquiry</h2>
+      <p id="who"></p>
+      <p>Meera Rao, our admissions coordinator, will call between 10 am and 7 pm. She will tell you about batch availability and fees, and can book a free demo class.</p>
+      <h3>What you sent</h3>
+      <dl id="summary" class="review"></dl>
+      <button type="button" id="again" class="btn quiet">Send another enquiry</button>
+    </section>
+  </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
